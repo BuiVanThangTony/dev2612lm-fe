@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xin chao FrontEnd</title>
+  </head>
+  <body>
+    <h1>Xin chào, tôi là học viên Devmaster</h1>
+    <p>Đây là trang web đầu tiên của tôi</p>
+    <button id="btn" type="button">Chào</button>
+    <p id="out" aria-live="polite"></p>
+
+    <script>
+      const btn = document.querySelector("#btn");
+      btn.addEventListener("click", () => {
+        document.querySelector("#out").textContent = "Chúc bạn học tốt";
+        console.log("Đã bấm nút");
+      });
+    </script>
+  </body>
+</html>
